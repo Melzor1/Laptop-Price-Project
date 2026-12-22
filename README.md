@@ -26,3 +26,4 @@ Every request to the model is saved in the database with its parameters and the 
 ![insert laptop](part2/images/insert%20laptop.png)
 ![terminal](part2/images/terminal%20prediction%20saved.png)
 ![table](part2/images/table%20results.png)
+![chart](images/chart.png)
