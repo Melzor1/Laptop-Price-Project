@@ -27,3 +27,5 @@ Every request to the model is saved in the database with its parameters and the 
 ![terminal](part2/images/terminal%20prediction%20saved.png)
 ![table](part2/images/table%20results.png)
 ![chart](images/chart.png)
+![laptop price server](images/pic1_laptop_price_server.png)
+![predict](images/pic2_predict.png)
